@@ -1,0 +1,7 @@
+# Normalizza i fine-riga: nel repository sempre LF (evita diff spuri tra Windows e Linux)
+* text=auto eol=lf
+
+# File binari: nessuna conversione
+*.jpg binary
+*.png binary
+*.ico binary
