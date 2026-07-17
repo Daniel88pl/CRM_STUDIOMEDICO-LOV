@@ -14,6 +14,7 @@ import Visits from "@/pages/Visits";
 import Deadlines from "@/pages/Deadlines";
 import CalendarPage from "@/pages/CalendarPage";
 import JobTitles from "@/pages/JobTitles";
+import ImportPdf from "@/pages/ImportPdf";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient({
@@ -119,6 +120,7 @@ function AppRoutes() {
           <Route path="/scadenze" component={Deadlines} />
           <Route path="/calendario" component={CalendarPage} />
           <Route path="/mansioni" component={JobTitles} />
+          <Route path="/importa-pdf" component={ImportPdf} />
           <Route component={NotFound} />
         </Switch>
       </Layout>

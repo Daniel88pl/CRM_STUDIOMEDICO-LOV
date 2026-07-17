@@ -6,6 +6,7 @@ import {
   Users,
   Stethoscope,
   ClipboardList,
+  FileUp,
   Calendar,
   CalendarDays,
   AlertTriangle,
@@ -26,6 +27,7 @@ const navItems = [
   { href: "/medici", label: "Medici", icon: Stethoscope },
   { href: "/mansioni", label: "Mansioni", icon: ClipboardList },
   { href: "/protocolli", label: "Accertamenti Medici", icon: Stethoscope },
+  { href: "/importa-pdf", label: "Importa PDF", icon: FileUp },
 ];
 
 function SidebarContent({ onClose }: { onClose?: () => void }) {
